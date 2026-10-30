@@ -27,6 +27,7 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 | [permission-ladder](universal/permission-ladder.md) | Fill-in table for a one-person business: do alone, do and tell me, ask first, never; unlisted actions start at ask first. |
 | [two-identities-apart](universal/two-identities-apart.md) | Keeps two brands or businesses separate in names, accounts, files, voice and contact lists; asks which business is meant and allows only written-down bridges. |
 | [staged-publish](universal/staged-publish.md) | Prepares changes in staging, gets a clear approval, publishes once, confirms the live result and keeps a rollback note; drafts emails and posts but never sends them. |
+| [project-hub-page](universal/project-hub-page.md) | Gives every new business or project one hub page with the same layout (quick links, open items, reports, tools, side projects), listed in an alphabetical menu. |
 
 ## Connect any AI to these skills (free, nothing to install)
 

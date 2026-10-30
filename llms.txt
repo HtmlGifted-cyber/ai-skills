@@ -12,6 +12,7 @@ Start with the router. Read it first, then load only the skills it lists for the
 - [permission-ladder](universal/permission-ladder.md): sort actions into do alone, do and tell me, ask first, and never.
 - [two-identities-apart](universal/two-identities-apart.md): keep two brands or businesses separate; ask which one is meant.
 - [staged-publish](universal/staged-publish.md): prepare, get approval, publish once, confirm, keep a rollback note; draft emails and posts, never send them.
+- [project-hub-page](universal/project-hub-page.md): one hub page per project with a fixed layout; the starter template for every new project.
 
 ## Packaged versions
 - [claude/](claude/): Claude skill folders (SKILL.md) for Claude Code and the Claude apps.

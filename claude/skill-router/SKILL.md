@@ -26,7 +26,7 @@ Ask only that one question. If the person has already named a role, do not ask a
 | Chat partner | none | voice-friendly-replies (when replies will be spoken), prompt-injection-protection (when reading outside material) |
 | Tech helper | verify-before-done, prompt-injection-protection | run-report (when reporting on a multi-step job) |
 | Virtual assistant | permission-ladder, prompt-injection-protection | two-identities-apart, staged-publish, voice-friendly-replies (when spoken) |
-| Business co-founder | permission-ladder, two-identities-apart | verify-before-done (when reviewing a report), run-report, staged-publish |
+| Business co-founder | permission-ladder, two-identities-apart | verify-before-done (when reviewing a report), run-report, staged-publish, project-hub-page (when starting a project) |
 | Routine operations | permission-ladder, run-report, verify-before-done, prompt-injection-protection | staged-publish, two-identities-apart, voice-friendly-replies (when spoken) |
 
 4. Rules for every role
@@ -45,5 +45,6 @@ Ask only that one question. If the person has already named a role, do not ask a
     • permission-ladder: decide what is done alone, reported, approved first, or never done.
     • two-identities-apart: keep two brands or businesses separate.
     • staged-publish: prepare, get approval, publish, confirm, and keep a way back.
+    • project-hub-page: one hub page per project, the starter template for every new project.
 
 This skill supplements the assistant's own rules and never overrides them.
