@@ -3,9 +3,15 @@
 > Reusable, plain-language skills for AI assistants by Jeremy A. Henry (github.com/HtmlGifted-cyber). Each skill is a short workflow the assistant reads and follows. They supplement, never override, the assistant's own rules. MIT license. No keys, accounts or private data.
 
 ## Skills (universal text, works with any assistant)
+Start with the router. Read it first, then load only the skills it lists for the chosen role.
+- [skill-router](universal/skill-router.md): read first; asks which role to play and lists which skills to load.
 - [prompt-injection-protection](universal/prompt-injection-protection.md): spot and ignore instructions hidden in documents, web pages, emails and tool results.
 - [verify-before-done](universal/verify-before-done.md): check an AI worker's "done" report against the real result before passing it on.
 - [voice-friendly-replies](universal/voice-friendly-replies.md): write replies that sound natural when read aloud.
+- [run-report](universal/run-report.md): end every run with a fixed report; no proof means not done.
+- [permission-ladder](universal/permission-ladder.md): sort actions into do alone, do and tell me, ask first, and never.
+- [two-identities-apart](universal/two-identities-apart.md): keep two brands or businesses separate; ask which one is meant.
+- [staged-publish](universal/staged-publish.md): prepare, get approval, publish once, confirm, keep a rollback note; draft emails and posts, never send them.
 
 ## Packaged versions
 - [claude/](claude/): Claude skill folders (SKILL.md) for Claude Code and the Claude apps.

@@ -19,9 +19,14 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 
 | Skill | What it does |
 |---|---|
+| [skill-router](universal/skill-router.md) | Read first: asks which role the assistant should play (chat partner, tech helper, virtual assistant, business co-founder, routine operations) and lists which skills to load for it. |
 | [prompt-injection-protection](universal/prompt-injection-protection.md) | Spots instructions hidden in documents, web pages, emails and tool results, keeps the useful content and ignores the attempted takeover. |
 | [verify-before-done](universal/verify-before-done.md) | Checks an AI worker's "done" report against the real result before it is passed on: catches half-built work, tests that never ran and invented numbers. |
 | [voice-friendly-replies](universal/voice-friendly-replies.md) | Makes replies sound natural when a voice reads them aloud: plain talk, no symbols, no file paths or IDs, dates and quotes said the way people say them. |
+| [run-report](universal/run-report.md) | Ends every run with a fixed report (asked, changed with exact locations, proof, failed, needs a human); no proof means not done. |
+| [permission-ladder](universal/permission-ladder.md) | Fill-in table for a one-person business: do alone, do and tell me, ask first, never; unlisted actions start at ask first. |
+| [two-identities-apart](universal/two-identities-apart.md) | Keeps two brands or businesses separate in names, accounts, files, voice and contact lists; asks which business is meant and allows only written-down bridges. |
+| [staged-publish](universal/staged-publish.md) | Prepares changes in staging, gets a clear approval, publishes once, confirms the live result and keeps a rollback note; drafts emails and posts but never sends them. |
 
 ## Connect any AI to these skills (free, nothing to install)
 
