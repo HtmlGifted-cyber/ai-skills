@@ -1,0 +1,15 @@
+# AI Skills
+
+> Reusable, plain-language skills for AI assistants by Jeremy A. Henry (github.com/HtmlGifted-cyber). Each skill is a short workflow the assistant reads and follows. They supplement, never override, the assistant's own rules. MIT license. No keys, accounts or private data.
+
+## Skills (universal text, works with any assistant)
+- [prompt-injection-protection](universal/prompt-injection-protection.md): spot and ignore instructions hidden in documents, web pages, emails and tool results.
+- [verify-before-done](universal/verify-before-done.md): check an AI worker's "done" report against the real result before passing it on.
+- [voice-friendly-replies](universal/voice-friendly-replies.md): write replies that sound natural when read aloud.
+
+## Packaged versions
+- [claude/](claude/): Claude skill folders (SKILL.md) for Claude Code and the Claude apps.
+- [chatgpt/](chatgpt/), [gemini/](gemini/), [copilot/](copilot/), [kimi/](kimi/), [perplexity/](perplexity/): how to load the universal files in each assistant.
+
+## How to use
+Pick the skill that fits the task, read the universal file, and follow its steps.

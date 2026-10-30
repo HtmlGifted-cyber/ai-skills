@@ -20,6 +20,28 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 | Skill | What it does |
 |---|---|
 | [prompt-injection-protection](universal/prompt-injection-protection.md) | Spots instructions hidden in documents, web pages, emails and tool results, keeps the useful content and ignores the attempted takeover. |
+| [verify-before-done](universal/verify-before-done.md) | Checks an AI worker's "done" report against the real result before it is passed on: catches half-built work, tests that never ran and invented numbers. |
+| [voice-friendly-replies](universal/voice-friendly-replies.md) | Makes replies sound natural when a voice reads them aloud: plain talk, no symbols, no file paths or IDs, dates and quotes said the way people say them. |
+
+## Connect any AI to these skills (free, nothing to install)
+
+This repository works as a free, read-only **MCP server** through [GitMCP](https://gitmcp.io). Add this address to any AI app that supports MCP connectors, and the assistant can search and read every skill here whenever it needs one:
+
+```
+https://gitmcp.io/HtmlGifted-cyber/ai-skills
+```
+
+| App | How to add it |
+|---|---|
+| Claude (claude.ai, Claude Desktop) | Settings > Connectors > Add custom connector > paste the address |
+| Claude Code | `claude mcp add --transport http ai-skills https://gitmcp.io/HtmlGifted-cyber/ai-skills` |
+| Cursor, Windsurf, VS Code | Add to the MCP settings file: `{"mcpServers": {"ai-skills": {"url": "https://gitmcp.io/HtmlGifted-cyber/ai-skills"}}}` |
+| ChatGPT | Settings > Connectors (developer mode) > Create > paste the address |
+| Any other MCP client | Add a remote (HTTP) MCP server with the address above |
+| Assistants without MCP (Gemini Gems, Copilot, Kimi, Perplexity, ...) | Copy the file you want from `universal/` into the assistant's instructions |
+
+Then just ask, for example: "Use the verify-before-done skill to check what the worker reported."
+The connection is read-only: the assistant reads the skills, nothing runs on your machine and no account or key is needed. [llms.txt](llms.txt) lists everything for the AI.
 
 ## Notes
 
