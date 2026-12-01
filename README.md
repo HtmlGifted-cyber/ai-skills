@@ -28,6 +28,9 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 | [two-identities-apart](universal/two-identities-apart.md) | Keeps two brands or businesses separate in names, accounts, files, voice and contact lists; asks which business is meant and allows only written-down bridges. |
 | [staged-publish](universal/staged-publish.md) | Prepares changes in staging, gets a clear approval, publishes once, confirms the live result and keeps a rollback note; drafts emails and posts but never sends them. |
 | [project-hub-page](universal/project-hub-page.md) | Gives every new business or project one hub page with the same layout (quick links, open items, reports, tools, side projects), listed in an alphabetical menu. |
+| [handoff-baton](universal/handoff-baton.md) | Writes one standard hand-over note when work passes between AI sessions, models or people: goal, proven work, unchecked claims, the exact next step, open questions and traps. |
+| [dictation-repair](universal/dictation-repair.md) | Understands voice-dictated messages: fixes misheard words from context, acts on the complete parts of cut-off messages and asks only when a guess would be risky. |
+| [premortem](universal/premortem.md) | Before a big or hard-to-undo action, imagines it already failed, lists why, adds a guard for each serious reason and makes a clear go or no-go call. |
 
 ## Connect any AI to these skills (free, nothing to install)
 

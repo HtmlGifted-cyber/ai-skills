@@ -13,6 +13,9 @@ Start with the router. Read it first, then load only the skills it lists for the
 - [two-identities-apart](universal/two-identities-apart.md): keep two brands or businesses separate; ask which one is meant.
 - [staged-publish](universal/staged-publish.md): prepare, get approval, publish once, confirm, keep a rollback note; draft emails and posts, never send them.
 - [project-hub-page](universal/project-hub-page.md): one hub page per project with a fixed layout; the starter template for every new project.
+- [handoff-baton](universal/handoff-baton.md): standard hand-over note between AI sessions, models or people; no hand-over without one.
+- [dictation-repair](universal/dictation-repair.md): understand voice-dictated and cut-off messages; ask only when a guess is risky.
+- [premortem](universal/premortem.md): before big or hard-to-undo actions, imagine failure, add guards, decide go or no-go.
 
 ## Packaged versions
 - [claude/](claude/): Claude skill folders (SKILL.md) for Claude Code and the Claude apps.
