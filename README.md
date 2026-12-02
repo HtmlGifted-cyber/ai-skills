@@ -31,7 +31,7 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 | [handoff-baton](universal/handoff-baton.md) | Writes one standard hand-over note when work passes between AI sessions, models or people: goal, proven work, unchecked claims, the exact next step, open questions and traps. |
 | [dictation-repair](universal/dictation-repair.md) | Understands voice-dictated messages: fixes misheard words from context, acts on the complete parts of cut-off messages and asks only when a guess would be risky. |
 | [premortem](universal/premortem.md) | Before a big or hard-to-undo action, imagines it already failed, lists why, adds a guard for each serious reason and makes a clear go or no-go call. |
-| [code-and-skill-vetting](universal/code-and-skill-vetting.md) | Checks any outside skill, MCP server, plugin, repo, script or package before it is installed or run: quarantine, read every file, scan for prompt/MCP injection, key theft, remote control and excess access, then install, trim or reject with a log. Claude version ships a read-only scanner (scan.py). |
+| [code-and-skill-vetting](universal/code-and-skill-vetting.md) | Checks any outside skill, MCP server, plugin, repo, script or package before it is installed or run: quarantine, read every file, scan for prompt/MCP injection, key theft, remote control and excess access, then install, install a clean rewrite with the bad parts removed, or reject - with a log. Claude version ships a read-only scanner (scan.py). |
 
 ## Connect any AI to these skills (free, nothing to install)
 
