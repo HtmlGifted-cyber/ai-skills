@@ -35,7 +35,6 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 | [ecosystem-map](universal/ecosystem-map.md) | Look up the ecosystem's row (accounts, connector profile, worker, folders, hard rules) before any action so nothing crosses between brands or projects. |
 | [device-resource-guard](universal/device-resource-guard.md) | One heavy job at a time on a shared computer: check memory, unload background local AI models, cap and pause jobs, leave room for the owner. |
 | [morning-check-in](universal/morning-check-in.md) | A short, verified morning briefing across all systems: overnight results, what's down, what needs the owner, and today's plan. |
-| [store-drift-watch](universal/store-drift-watch.md) | Daily check that store and site pages still match what was approved, catching re-syncs that silently undo fixes. |
 | [forge-task-writer](universal/forge-task-writer.md) | Write small, test-first, machine-checked coding jobs so cheaper or free AI workers finish them instead of faking done. |
 | [offline-first-checklist](universal/offline-first-checklist.md) | Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status. |
 | [affiliate-link-manager](universal/affiliate-link-manager.md) | Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly. |
@@ -66,3 +65,4 @@ The connection is read-only: the assistant reads the skills, nothing runs on you
 - Nothing here contains keys, passwords or private data. Please report anything that looks wrong through an issue.
 
 License: MIT (see LICENSE).
+

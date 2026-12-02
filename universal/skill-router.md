@@ -52,9 +52,9 @@ Ask only that one question. If the person has already named a role, do not ask a
     • ecosystem-map: use only the right ecosystem's accounts, connectors, workers and folders.
     • device-resource-guard: one heavy job at a time on a shared computer; leave room for the owner.
     • morning-check-in: a short, verified morning briefing.
-    • store-drift-watch: daily check that store pages still match what was approved.
     • forge-task-writer: small, test-first jobs that cheaper AI workers can finish.
     • offline-first-checklist: keep the core working with no internet.
     • affiliate-link-manager: one register, right brand, always disclosed.
 
 This skill supplements the assistant's own rules and never overrides them.
+
