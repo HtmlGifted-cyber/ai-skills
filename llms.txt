@@ -34,6 +34,7 @@ Start with the router. Read it first, then load only the skills it lists for the
 - [Assisted Walkthrough](chatgpt/dot/assisted-walkthrough/SKILL.md): Guide someone through a task one observed step at a time.
 - [Blocker to Workaround](chatgpt/dot/blocker-to-workaround/SKILL.md): Find an authorized substitute for a blocked route and report the remaining gap.
 - [Capability Preflight](chatgpt/dot/capability-preflight/SKILL.md): Verify usable access to the exact destination before relying on an app.
+- [Concurrent Edit Check](chatgpt/dot/concurrent-edit-check/SKILL.md): Preserve intervening edits when a shared item changes during drafting.
 - [Conversation Field Notes](chatgpt/dot/conversation-field-notes/SKILL.md): Keep just enough private context to resume work.
 - [Correction First](chatgpt/dot/correction-first/SKILL.md): Apply the latest correction to the affected work without disturbing unrelated work.
 - [Evidence Reconciliation](chatgpt/dot/evidence-reconciliation/SKILL.md): Resolve conflicting reports by comparing scope, timing, and direct evidence.
@@ -41,7 +42,9 @@ Start with the router. Read it first, then load only the skills it lists for the
 - [No-News Update](chatgpt/dot/no-news-update/SKILL.md): Keep people informed about ongoing work without repeating status that hasn’t changed.
 - [Quick-Win Queue](chatgpt/dot/quick-win-queue/SKILL.md): Turn a cross-project backlog into one ready next action and a parked queue.
 - [Scheduled Run Rewrite](chatgpt/dot/scheduled-run-rewrite/SKILL.md): Turn an existing automation prompt into useful, verifiable work without silently changing its schedule.
+- [Search Coverage](chatgpt/dot/search-coverage/SKILL.md): Check for missing pages, filters and inaccessible sources before claiming all or none.
 - [Smallest Real-World Test](chatgpt/dot/smallest-real-world-test/SKILL.md): Design the lowest-risk representative test of an outcome the user actually needs.
+- [Uncertain Write Recovery](chatgpt/dot/uncertain-write-recovery/SKILL.md): Check whether an interrupted action took effect before risking a duplicate.
 - [Voice Work Split](chatgpt/dot/voice-work-split/SKILL.md): Separate ready spoken answers from tool work and written deliverables.
 - [Yes or No First](chatgpt/dot/yes-no-first/SKILL.md): Do the smallest reliable check and lead with a direct answer.
 
