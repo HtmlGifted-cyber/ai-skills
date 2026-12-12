@@ -1,6 +1,6 @@
 # Dot skill index
 
-Reusable assistant workflows. Start with the skill that matches the current job, not the entire collection. On hosts that don't auto-discover skills, open the file by path or name. No private notes, account settings, or permissions are stored here.
+Use the [ChatGPT entry point](../README.md) for the current workflow. Load only the matching skill. For connector work, check access with Capability Preflight; use Blocker to Workaround only when the chosen route is blocked. Quick-Win Queue is for choosing what to do next, and Assisted Walkthrough is for guiding someone through their own actions. Neither controls how an authorized build is split or delivered.
 
 | Skill | Use it to |
 | --- | --- |
@@ -21,6 +21,3 @@ Reusable assistant workflows. Start with the skill that matches the current job,
 | [Voice Work Split](voice-work-split/SKILL.md) | Separate ready spoken answers from tool work and written deliverables. |
 | [Yes or No First](yes-no-first/SKILL.md) | Lead with yes or no for supported binary answers and state uncertainty when needed. |
 
-MCP can retrieve these files when the host permits it; reading the index doesn't install skills or enable automatic call-start behavior.
-
-For an end-to-end build, follow the [default project delivery workflow](../../universal/skill-router.md): plan briefly, build the integrated result, test, fix, package and seek approval only for consequential release or scope changes. Narrow handoff and reporting skills are optional when applicable.
