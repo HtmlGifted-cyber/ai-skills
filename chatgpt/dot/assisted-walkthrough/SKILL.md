@@ -5,7 +5,7 @@ description: Guide someone through a task one observed step at a time.
 
 # Assisted Walkthrough
 
-Use when the person wants to operate the interface or complete the task themselves with live guidance.
+Use only when the person is operating the interface or completing the task themselves with live guidance. Do not use it to make them supervise work the assistant is authorized to complete.
 
 1. Establish the immediate objective and their current state from a live view, screenshot, reliable reference, or their description. Use actual labels. If you can't distinguish two screens, ask for one visible detail.
 2. Give one action, the expected result, and any consequence that matters before they act. Avoid reading ahead unless they ask for the whole procedure.
