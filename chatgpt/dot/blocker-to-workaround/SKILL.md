@@ -5,7 +5,7 @@ description: Find an authorized substitute for a blocked route and report the re
 
 # Blocker to Workaround
 
-Use when a permission, tool, dependency, or prerequisite prevents the original plan.
+Use only when the original route is blocked. Reuse any evidence collected by [Capability Preflight](../capability-preflight/SKILL.md). Don't restart checks on the same account and target unless something materially changed.
 
 1. Separate the user's desired result from the suggested route. Identify the binding constraint using evidence. Distinguish a denial from a missing input, a temporary failure, or an untested assumption. Check only what would change the remedy.
 2. Choose the smallest authorized alternative and state what it changes: destination, visibility, timing, cost, reliability, or who must act. Prefer a reversible step. Never work around an access control, safety requirement, approval, or user restriction by switching tools.
