@@ -1,4 +1,4 @@
-# Scout skill index
+# Dot skill index
 
 Reusable assistant workflows. Start with the skill that matches the current job, not the entire collection. On hosts that don't auto-discover skills, open the file by path or name. No private notes, account settings, or permissions are stored here.
 

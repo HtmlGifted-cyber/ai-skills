@@ -8,7 +8,7 @@ Shared workflows live in `universal/`. Platform-specific and assistant collectio
 |---|---|---|
 | `universal/` | Any assistant | Paste the Markdown file into the assistant's custom instructions, system prompt or project knowledge. |
 | `claude/` | Claude (Claude Code, Claude apps) | Copy the skill folder into `~/.claude/skills/` (Claude Code) or upload it as a skill in the Claude app. |
-| `chatgpt/` | ChatGPT | Use the shared skills or browse the [Scout collection](chatgpt/scout/README.md). |
+| `chatgpt/` | ChatGPT | Use the shared skills or browse the [Dot collection](chatgpt/dot/README.md). |
 | `gemini/` | Gemini | Create a Gem and paste the universal file into its instructions. |
 | `copilot/` | Microsoft Copilot / GitHub Copilot | Add the universal file as custom instructions (for GitHub Copilot: `.github/copilot-instructions.md`). |
 | `kimi/` | Kimi | Paste the universal file at the start of a conversation or into a saved prompt. |
@@ -40,9 +40,9 @@ Shared workflows live in `universal/`. Platform-specific and assistant collectio
 | [offline-first-checklist](universal/offline-first-checklist.md) | Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status. |
 | [affiliate-link-manager](universal/affiliate-link-manager.md) | Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly. |
 
-## Scout skills
+## Dot skills
 
-The [Scout skill index](chatgpt/scout/README.md) lists reusable skills for conversation, triage, verification, and recurring work. They're plain-language workflows, not capabilities or permissions. The folder contains no private notes or account-specific settings. Read only the skill that fits the current job; reading through MCP doesn't turn on automatic invocation.
+The [Dot skill index](chatgpt/dot/README.md) lists reusable skills for conversation, triage, verification, and recurring work. They're plain-language workflows, not capabilities or permissions. The folder contains no private notes or account-specific settings. Read only the skill that fits the current job; reading through MCP doesn't turn on automatic invocation.
 
 ## Connect any AI to these skills (free, nothing to install)
 
