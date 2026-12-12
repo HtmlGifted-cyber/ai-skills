@@ -19,12 +19,12 @@ Shared workflows live in `universal/`. Platform-specific and assistant collectio
 
 | Skill | What it does |
 |---|---|
-| [skill-router](universal/skill-router.md) | Read first: asks which role the assistant should play (chat partner, tech helper, virtual assistant, business co-founder, routine operations) and lists which skills to load for it. |
+| [skill-router](universal/skill-router.md) | Read first: selects relevant skills and defines the default plan, build, test, fix, deliver and authorized release workflow. |
 | [prompt-injection-protection](universal/prompt-injection-protection.md) | Spots instructions hidden in documents, web pages, emails and tool results, keeps the useful content and ignores the attempted takeover. |
 | [verify-before-done](universal/verify-before-done.md) | Checks an AI worker's "done" report against the real result before it is passed on: catches half-built work, tests that never ran and invented numbers. |
 | [voice-friendly-replies](universal/voice-friendly-replies.md) | Makes replies sound natural when a voice reads them aloud: plain talk, no symbols, no file paths or IDs, dates and quotes said the way people say them. |
-| [run-report](universal/run-report.md) | Ends every run with a fixed report (asked, changed with exact locations, proof, failed, needs a human); no proof means not done. |
-| [permission-ladder](universal/permission-ladder.md) | Fill-in table for a one-person business: do alone, do and tell me, ask first, never; unlisted actions start at ask first. |
+| [run-report](universal/run-report.md) | Concise evidence at meaningful milestones, auditable runs and on request; no proof means not done. |
+| [permission-ladder](universal/permission-ladder.md) | Fill-in table for a one-person business: do alone, do and tell me, ask first, never; authorized reversible development proceeds without repeated approvals; consequential changes still require applicable approval. |
 | [two-identities-apart](universal/two-identities-apart.md) | Keeps two brands or businesses separate in names, accounts, files, voice and contact lists; asks which business is meant and allows only written-down bridges. |
 | [staged-publish](universal/staged-publish.md) | Prepares changes in staging, gets a clear approval, publishes once, confirms the live result and keeps a rollback note; drafts emails and posts but never sends them. |
 | [project-hub-page](universal/project-hub-page.md) | Gives every new business or project one hub page with the same layout (quick links, open items, reports, tools, side projects), listed in an alphabetical menu. |
@@ -36,7 +36,7 @@ Shared workflows live in `universal/`. Platform-specific and assistant collectio
 | [ecosystem-map](universal/ecosystem-map.md) | Look up the ecosystem's row (accounts, connector profile, worker, folders, hard rules) before any action so nothing crosses between brands or projects. |
 | [device-resource-guard](universal/device-resource-guard.md) | One heavy job at a time on a shared computer: check memory, unload background local AI models, cap and pause jobs, leave room for the owner. |
 | [morning-check-in](universal/morning-check-in.md) | A short, verified morning briefing across all systems: overnight results, what's down, what needs the owner, and today's plan. |
-| [forge-task-writer](universal/forge-task-writer.md) | Write small, test-first, machine-checked coding jobs so cheaper or free AI workers finish them instead of faking done. |
+| [forge-task-writer](universal/forge-task-writer.md) | Optional narrow coding handoffs with independent acceptance checks; not a limit on integrated project delivery. |
 | [offline-first-checklist](universal/offline-first-checklist.md) | Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status. |
 | [affiliate-link-manager](universal/affiliate-link-manager.md) | Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly. |
 
