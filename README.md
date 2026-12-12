@@ -2,13 +2,13 @@
 
 Reusable skills and instruction sets for AI assistants, maintained by Jeremy A. Henry ([@HtmlGifted-cyber](https://github.com/HtmlGifted-cyber)).
 
-Each skill is written once in plain language (`universal/`) and packaged for the assistants that support skills or custom instructions.
+Shared workflows live in `universal/`. Platform-specific and assistant collections live alongside their usage guides.
 
 | Folder | Assistant | How to use a skill |
 |---|---|---|
 | `universal/` | Any assistant | Paste the Markdown file into the assistant's custom instructions, system prompt or project knowledge. |
 | `claude/` | Claude (Claude Code, Claude apps) | Copy the skill folder into `~/.claude/skills/` (Claude Code) or upload it as a skill in the Claude app. |
-| `chatgpt/` | ChatGPT | Create a custom GPT or Project and paste the universal file into its instructions or knowledge. |
+| `chatgpt/` | ChatGPT | Use the shared skills or browse the [Scout collection](chatgpt/scout/README.md). |
 | `gemini/` | Gemini | Create a Gem and paste the universal file into its instructions. |
 | `copilot/` | Microsoft Copilot / GitHub Copilot | Add the universal file as custom instructions (for GitHub Copilot: `.github/copilot-instructions.md`). |
 | `kimi/` | Kimi | Paste the universal file at the start of a conversation or into a saved prompt. |
@@ -39,6 +39,10 @@ Each skill is written once in plain language (`universal/`) and packaged for the
 | [forge-task-writer](universal/forge-task-writer.md) | Write small, test-first, machine-checked coding jobs so cheaper or free AI workers finish them instead of faking done. |
 | [offline-first-checklist](universal/offline-first-checklist.md) | Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status. |
 | [affiliate-link-manager](universal/affiliate-link-manager.md) | Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly. |
+
+## Scout skills
+
+The [Scout skill index](chatgpt/scout/README.md) lists reusable skills for conversation, triage, verification, and recurring work. They're plain-language workflows, not capabilities or permissions. The folder contains no private notes or account-specific settings. Read only the skill that fits the current job; reading through MCP doesn't turn on automatic invocation.
 
 ## Connect any AI to these skills (free, nothing to install)
 

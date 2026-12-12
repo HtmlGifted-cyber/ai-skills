@@ -1,0 +1,21 @@
+# Scout skill index
+
+Reusable assistant workflows. Start with the skill that matches the current job, not the entire collection. On hosts that don't auto-discover skills, open the file by path or name. No private notes, account settings, or permissions are stored here.
+
+| Skill | Use it to |
+| --- | --- |
+| [Assisted Walkthrough](assisted-walkthrough/SKILL.md) | Guide someone through a task one observed step at a time. |
+| [Blocker to Workaround](blocker-to-workaround/SKILL.md) | Find an authorized substitute for a blocked route and report the remaining gap. |
+| [Capability Preflight](capability-preflight/SKILL.md) | Verify usable access to the exact destination before relying on an app. |
+| [Conversation Field Notes](conversation-field-notes/SKILL.md) | Keep just enough private context to resume work. |
+| [Correction First](correction-first/SKILL.md) | Apply the latest correction to the affected work without disturbing unrelated work. |
+| [Evidence Reconciliation](evidence-reconciliation/SKILL.md) | Resolve conflicting reports by comparing scope, timing, and direct evidence. |
+| [Goal-Aligned Next Move](goal-aligned-next-move/SKILL.md) | Interview a person and choose a measurable move toward an agreed goal. |
+| [No-News Update](no-news-update/SKILL.md) | Keep people informed about ongoing work without repeating status that hasn’t changed. |
+| [Quick-Win Queue](quick-win-queue/SKILL.md) | Turn a cross-project backlog into one ready next action and a parked queue. |
+| [Scheduled Run Rewrite](scheduled-run-rewrite/SKILL.md) | Turn an existing automation prompt into useful, verifiable work without silently changing its schedule. |
+| [Smallest Real-World Test](smallest-real-world-test/SKILL.md) | Design the lowest-risk representative test of an outcome the user actually needs. |
+| [Voice Work Split](voice-work-split/SKILL.md) | Separate ready spoken answers from tool work and written deliverables. |
+| [Yes or No First](yes-no-first/SKILL.md) | Do the smallest reliable check and lead with a direct answer. |
+
+MCP can retrieve these files when the host permits it; reading the index doesn't install skills or enable automatic call-start behavior.
