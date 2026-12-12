@@ -1,7 +1,6 @@
 # Vetting log: GitMCP connectors (2026-12-10)
 
-Method: `universal/code-and-skill-vetting.md`. Scan and tool review by Vibe (GLM, on Mistral) in Jeremy's Mistral Vibe workspace;
-reviewed and recorded by Claude (repo head).
+Method: `universal/code-and-skill-vetting.md` (read-only source and capability review).
 
 | Item | Source | What it does |
 |---|---|---|
@@ -27,9 +26,6 @@ reviewed and recorded by Claude (repo head).
 
 ## Notes
 - `fetch_generic_url_content` needs a `_confirmationReason` argument or the call errors.
-- Vibe reported `main`-branch raw links in ai-skills `llms.txt` returning 404 (repo serves `master`). This repo's own
+- The review found `main`-branch raw links in ai-skills `llms.txt` returning 404 (repo serves `master`). This repo's own
   `llms.txt` contains no `main` links (checked 2026-12-10), so the 404s come from GitMCP's generated copy, not the repo.
-- `gitmcp.io` is approved as a source for **read-only repo documentation** connectors in this ecosystem.
-
-Connected in: Mistral Vibe (`ai_skills_da46`, `freellmapi_f7ad`, `openreply_2906`); the same URLs are also connected in Grok,
-Perplexity, Astra and You.com.
+- This was a dated review of read-only documentation capability, not permission to install or use a connector.

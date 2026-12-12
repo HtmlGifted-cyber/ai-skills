@@ -1,7 +1,7 @@
 # Provenance & Origin
 
 **Skill:** Last 30 Days (Content Research Automation)  
-**Author:** Jeremy A. Henry (authorjeremyahenry03@gmail.com)  
+**Origin:** AI Skills project. See the repository license and commit history for attribution.
 **Repository:** HtmlGifted-cyber/ai-skills  
 **Original Created:** December 10, 2026  
 **Commit Hash:** `origin/master` (see git log for exact commit)

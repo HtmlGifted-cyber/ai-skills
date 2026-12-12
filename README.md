@@ -1,12 +1,12 @@
 # AI Skills
 
-Reusable skills and instruction sets for AI assistants, maintained by Jeremy A. Henry ([@HtmlGifted-cyber](https://github.com/HtmlGifted-cyber)).
+Reusable skills and instruction sets for AI assistants.
 
-Shared workflows live in `universal/`. Platform-specific and assistant collections live alongside their usage guides.
+The current shared workflow lives in `universal/`. Load only the skill needed for the task. If an MCP-generated summary differs, use the specific canonical source file at the selected revision. Platform packages are copies; refresh them before relying on an older installation.
 
 | Folder | Assistant | How to use a skill |
 |---|---|---|
-| `universal/` | Any assistant | Paste the Markdown file into the assistant's custom instructions, system prompt or project knowledge. |
+| `universal/` | Any assistant | Open the matching source file on demand. |
 | `claude/` | Claude (Claude Code, Claude apps) | Copy the skill folder into `~/.claude/skills/` (Claude Code) or upload it as a skill in the Claude app. |
 | `chatgpt/` | ChatGPT | Use the shared skills or browse the [Dot collection](chatgpt/dot/README.md). |
 | `gemini/` | Gemini | Create a Gem and paste the universal file into its instructions. |
@@ -59,7 +59,7 @@ https://gitmcp.io/HtmlGifted-cyber/ai-skills
 | Cursor, Windsurf, VS Code | Add to the MCP settings file: `{"mcpServers": {"ai-skills": {"url": "https://gitmcp.io/HtmlGifted-cyber/ai-skills"}}}` |
 | ChatGPT | Settings > Connectors (developer mode) > Create > paste the address |
 | Any other MCP client | Add a remote (HTTP) MCP server with the address above |
-| Assistants without MCP (Gemini Gems, Copilot, Kimi, Perplexity, ...) | Copy the file you want from `universal/` into the assistant's instructions |
+| Assistants without MCP (Gemini Gems, Copilot, Kimi, Perplexity, ...) | Open the matching Universal skill as needed |
 
 Then just ask, for example: "Use the verify-before-done skill to check what the worker reported."
 The connection is read-only: the assistant reads the skills, nothing runs on your machine and no account or key is needed. [llms.txt](llms.txt) lists everything for the AI.
