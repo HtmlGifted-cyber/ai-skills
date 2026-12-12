@@ -22,3 +22,5 @@ Reusable assistant workflows. Start with the skill that matches the current job,
 | [Yes or No First](yes-no-first/SKILL.md) | Lead with yes or no for supported binary answers and state uncertainty when needed. |
 
 MCP can retrieve these files when the host permits it; reading the index doesn't install skills or enable automatic call-start behavior.
+
+For an end-to-end build, follow the [default project delivery workflow](../../universal/skill-router.md): plan briefly, build the integrated result, test, fix, package and seek approval only for consequential release or scope changes. Narrow handoff and reporting skills are optional when applicable.
