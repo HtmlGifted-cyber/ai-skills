@@ -13,6 +13,7 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Correction First](correction-first/SKILL.md) | Apply the latest correction to the affected work without disturbing unrelated work. |
 | [Evidence Reconciliation](evidence-reconciliation/SKILL.md) | Resolve conflicting reports by comparing scope, timing, and direct evidence. |
 | [Goal-Aligned Next Move](goal-aligned-next-move/SKILL.md) | Assess goals, evidence and constraints to choose a measurable next move. |
+| [Mini-Me Worker](mini-me-worker/SKILL.md) | Use a separate local worker to review a draft and its evidence before handoff. |
 | [No-News Update](no-news-update/SKILL.md) | Keep people informed about ongoing work without repeating status that hasn’t changed. |
 | [Quick-Win Queue](quick-win-queue/SKILL.md) | Turn a cross-project backlog into one ready next action and a parked queue. |
 | [Scheduled Run Rewrite](scheduled-run-rewrite/SKILL.md) | Turn an existing automation prompt into useful, verifiable work without silently changing its schedule. |
