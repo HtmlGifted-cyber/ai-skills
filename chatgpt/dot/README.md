@@ -7,6 +7,7 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Assisted Walkthrough](assisted-walkthrough/SKILL.md) | Guide someone through a task one observed step at a time. |
 | [Blocker to Workaround](blocker-to-workaround/SKILL.md) | Find an authorized substitute for a blocked route and report the remaining gap. |
 | [Capability Preflight](capability-preflight/SKILL.md) | Verify usable access to the exact destination before relying on an app. |
+| [Check Before Handoff](check-before-handoff/SKILL.md) | Verify the result against the request and evidence before calling it done. |
 | [Concurrent Edit Check](concurrent-edit-check/SKILL.md) | Preserve intervening edits when a shared item changes during drafting. |
 | [Conversation Field Notes](conversation-field-notes/SKILL.md) | Track decisions, corrections and next steps in a private note for resuming work. |
 | [Correction First](correction-first/SKILL.md) | Apply the latest correction to the affected work without disturbing unrelated work. |
