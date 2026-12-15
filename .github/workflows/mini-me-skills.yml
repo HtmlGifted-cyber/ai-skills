@@ -1,0 +1,10 @@
+name: Mini-Me skills sync check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/sync-mini-me-skills.py --check

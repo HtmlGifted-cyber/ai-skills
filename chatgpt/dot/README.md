@@ -23,3 +23,4 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Voice Work Split](voice-work-split/SKILL.md) | Separate ready spoken answers from tool work and written deliverables. |
 | [Yes or No First](yes-no-first/SKILL.md) | Lead with yes or no for supported binary answers and state uncertainty when needed. |
 
+Worker-safe copies of these skills (without Mini-Me Worker) are generated into [mini-me](mini-me/README.md); do not edit them by hand.
