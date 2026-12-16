@@ -24,6 +24,7 @@ Use the current router for project work, then load only the skills needed. If th
 - [forge-task-writer](universal/forge-task-writer.md): Optional narrow coding handoffs with independent acceptance checks; not a limit on integrated project delivery.
 - [offline-first-checklist](universal/offline-first-checklist.md): Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status.
 - [affiliate-link-manager](universal/affiliate-link-manager.md): Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly.
+- [model-switcher](universal/model-switcher/SKILL.md): choose the cheapest available model and effort that can do the task; switch only where the runtime allows; no unapproved paid fallback.
 
 ## Packaged versions
 - [claude/](claude/): Claude skill folders (SKILL.md) for Claude Code and the Claude apps.
@@ -34,6 +35,7 @@ Use the current router for project work, then load only the skills needed. If th
 - [Assisted Walkthrough](chatgpt/dot/assisted-walkthrough/SKILL.md): Guide someone through a task one observed step at a time.
 - [Blocker to Workaround](chatgpt/dot/blocker-to-workaround/SKILL.md): Find an authorized substitute for a blocked route and report the remaining gap.
 - [Capability Preflight](chatgpt/dot/capability-preflight/SKILL.md): Verify usable access to the exact destination before relying on an app.
+- [ChatGPT Model Switcher](chatgpt/dot/chatgpt-model-switcher/SKILL.md): Choose the ChatGPT or Codex model, reasoning level and speed for a task, verified against current OpenAI docs.
 - [Concurrent Edit Check](chatgpt/dot/concurrent-edit-check/SKILL.md): Preserve intervening edits when a shared item changes during drafting.
 - [Conversation Field Notes](chatgpt/dot/conversation-field-notes/SKILL.md): Track decisions, corrections and next steps in a private note for resuming work.
 - [Correction First](chatgpt/dot/correction-first/SKILL.md): Apply the latest correction to the affected work without disturbing unrelated work.

@@ -39,6 +39,7 @@ The current shared workflow lives in `universal/`. Load only the skill needed fo
 | [forge-task-writer](universal/forge-task-writer.md) | Optional narrow coding handoffs with independent acceptance checks; not a limit on integrated project delivery. |
 | [offline-first-checklist](universal/offline-first-checklist.md) | Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status. |
 | [affiliate-link-manager](universal/affiliate-link-manager.md) | Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly. |
+| [model-switcher](universal/model-switcher/SKILL.md) | Picks the cheapest available model and effort that can do the task (Quick Relay, Chill, Workload), switches only where the runtime allows it, and never falls back to paid use without approval. |
 
 ## Dot skills
 
