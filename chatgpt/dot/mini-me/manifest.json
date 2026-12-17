@@ -4,6 +4,7 @@
     "assisted-walkthrough": "a14eeb8f331b3cf8e0ab905a50bdc49f88846fb63b4e38bb1f33e5ac47899be7",
     "blocker-to-workaround": "eb9b4cc9c9b4024faba759205dc6080219f0e1abb486f212f93d92fa14566dae",
     "capability-preflight": "2fcc6745c0233e7a3b512c7c413b19ffe3dbadd67f39e1073dc9735c74c09918",
+    "chatgpt-model-switcher": "1c4ebbc5edc6429f256ad8d29150b0bf12fe902989955b6b3cfd791a11ee8a8d",
     "check-before-handoff": "46cc34fafb5e8942dfb237886317fbc890e1d595f71d262b2e142497eb9e174f",
     "concurrent-edit-check": "b2859b90f9ca6d42ea60cafde2792a9da9cafd262c4db1ed18f401527b53ac84",
     "conversation-field-notes": "e713a94f2ccc7686422c7a963b04456b50f260d456f33d907173ec970791f024",
