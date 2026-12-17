@@ -22,6 +22,7 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Smallest Real-World Test](smallest-real-world-test/SKILL.md) | Design the lowest-risk representative test of an outcome the user actually needs. |
 | [Uncertain Write Recovery](uncertain-write-recovery/SKILL.md) | Check whether an interrupted action took effect before risking a duplicate. |
 | [Voice Work Split](voice-work-split/SKILL.md) | Separate ready spoken answers from tool work and written deliverables. |
+| [Web Designer](web-designer/SKILL.md) | Design and verify responsive sites and dashboards with clear, useful interactions. |
 | [Yes or No First](yes-no-first/SKILL.md) | Lead with yes or no for supported binary answers and state uncertainty when needed. |
 
 Worker-safe copies of these skills (without Mini-Me Worker) are generated into [mini-me](mini-me/README.md); do not edit them by hand.
