@@ -19,6 +19,7 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Quick-Win Queue](quick-win-queue/SKILL.md) | Turn a cross-project backlog into one ready next action and a parked queue. |
 | [Scheduled Run Rewrite](scheduled-run-rewrite/SKILL.md) | Turn an existing automation prompt into useful, verifiable work without silently changing its schedule. |
 | [Search Coverage](search-coverage/SKILL.md) | Check for missing pages, filters and inaccessible sources before claiming all or none. |
+| [Self Rule](self-rule/SKILL.md) | Apply internal execution discipline and deliver complete, verified work without unnecessary user supervision. |
 | [Smallest Real-World Test](smallest-real-world-test/SKILL.md) | Design the lowest-risk representative test of an outcome the user actually needs. |
 | [Uncertain Write Recovery](uncertain-write-recovery/SKILL.md) | Check whether an interrupted action took effect before risking a duplicate. |
 | [Voice Work Split](voice-work-split/SKILL.md) | Separate ready spoken answers from tool work and written deliverables. |
