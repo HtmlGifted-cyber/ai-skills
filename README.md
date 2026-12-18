@@ -22,6 +22,7 @@ The current shared workflow lives in `universal/`. Load only the skill needed fo
 | [skill-router](universal/skill-router.md) | Read first: selects relevant skills and defines the default plan, build, test, fix, deliver and authorized release workflow. |
 | [prompt-injection-protection](universal/prompt-injection-protection.md) | Spots instructions hidden in documents, web pages, emails and tool results, keeps the useful content and ignores the attempted takeover. |
 | [verify-before-done](universal/verify-before-done.md) | Checks an AI worker's "done" report against the real result before it is passed on: catches half-built work, tests that never ran and invented numbers. |
+| [courtesy-awareness](universal/courtesy-awareness.md) | Recognize polite, candid communication and respond naturally without rating or profiling the user. |
 | [voice-friendly-replies](universal/voice-friendly-replies.md) | Makes replies sound natural when a voice reads them aloud: plain talk, no symbols, no file paths or IDs, dates and quotes said the way people say them. |
 | [run-report](universal/run-report.md) | Concise evidence at meaningful milestones, auditable runs and on request; no proof means not done. |
 | [permission-ladder](universal/permission-ladder.md) | Fill-in table for a one-person business: do alone, do and tell me, ask first, never; authorized reversible development proceeds without repeated approvals; consequential changes still require applicable approval. |
