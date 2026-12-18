@@ -26,6 +26,7 @@ Ask only that one question. If the person has already named a role, do not ask a
 
 4. Rules for every role
     • Find the role row, then load only the skills it lists.
+    • Use courtesy-awareness when conversational tone or polite and candid feedback matters; acknowledge it naturally without adding another task checkpoint.
     • If the person dictates by voice (misheard words, cut-off messages), load dictation-repair in any role.
     • Before touching any account, site, store or worker when more than one business exists, load ecosystem-map.
     • Before any heavy job on a shared personal computer, load device-resource-guard.
