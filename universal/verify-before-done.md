@@ -24,6 +24,8 @@ Never repeat "done" until you have checked the result yourself, in the place whe
 4. Split work so it can be checked
 Give each worker one small task with one clear deliverable and the exact file or place it belongs in. Small tasks are faster to verify and harder to fake. A gate that only checks "tests pass" will let half-built work through; add a check that the user-facing part exists.
 
+Apply these checks to internal work steps and delegated tasks. For an approved integrated project, continue through the checks without turning them into separate owner handoffs; build the full scope, test the integrated result, fix failures, and retest. Involve the owner only for necessary approval, manual intervention, an essential decision, or the final walkthrough. Do not skip checks or required features to claim completion.
+
 5. Record what you found
 Keep a simple log per claim: who claimed it, what they claimed, the proof they gave, and whether your check confirmed it (true or false). Over time this shows which workers and models can be trusted with which jobs.
 
