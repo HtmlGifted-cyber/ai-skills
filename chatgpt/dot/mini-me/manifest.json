@@ -15,9 +15,11 @@
     "quick-win-queue": "a86478a317ba21d5c9a68603e4cd2dc360903b2d53f250a2db4a1cbde19d4b4f",
     "scheduled-run-rewrite": "d918feb104a75ccb9d85f11629b3bb3fcc27672cce3f315fd1191f28f16a7fb8",
     "search-coverage": "bc366e6b3c435ea41b12059fd3a8e8b0982d40357d54cb20c41e74002b531b90",
+    "self-rule": "c6faf1b051f662859b9858d0d58638033abde2dcbe99bf1f00b31a515f15f5ed",
     "smallest-real-world-test": "3ed7a57922b9c2a6049535e4495cc09721c7c6a3a87b440484d3c92d1ccd4bc1",
     "uncertain-write-recovery": "d2eca2025409a2f67a0ce168f017ec782fdf934fb7556606c258bada44c8d074",
     "voice-work-split": "f59b56c0a250c0d2b6306a10a30785b319657b5d8f048c93a5d3a0c8b98553ce",
+    "web-designer": "14abced87f001dd95ddd4a608c1b0e5832785412b70094fb6eb14ad3182d9ca2",
     "yes-no-first": "665a40bc0217a3eba791cd0100ef31515f8764ce7d7962515e56e61e0a26e4a2"
   }
 }
