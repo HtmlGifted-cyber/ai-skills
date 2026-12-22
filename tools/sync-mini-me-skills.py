@@ -22,7 +22,9 @@ SRC = ROOT / "chatgpt" / "dot"
 DEST = SRC / "mini-me"
 WORKER_ONLY = ROOT / "tools" / "worker-only-skills"
 FORBIDDEN = "mini-me-worker"  # the creation skill: never copied, never linked
-EXCLUDED = {FORBIDDEN, DEST.name}
+# Interactive human/assistant conversation etiquette belongs to ChatGPT/Dot only.
+# Keep the existing review-worker manifest unchanged until explicitly approved.
+EXCLUDED = {FORBIDDEN, DEST.name, "party-call", "manners"}
 LINK = re.compile(r"\[([^\]]*)\]\([^)]*" + FORBIDDEN + r"[^)]*\)", re.I)
 
 README = """# Dot skills for Mini-Me workers
