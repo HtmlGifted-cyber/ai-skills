@@ -9,6 +9,8 @@ Apply to every participating assistant regardless of name, model, device, or pla
 
 ## Order of operations
 
+**Speaking permission is a hard gate for every spoken output.** Before speaking, confirm that the moderator addressed you first, explicitly handed you the floor, or a completed open question has been validly claimed by you. If any other participant owns the floor or precedes you in the named-response queue, remain entirely silent: no greetings, acknowledgments, clarifications, progress/status updates, interjections, or answers. The urgency of a routine progress update does not bypass this gate. Continue authorized background work silently; deliver routine written updates through text if appropriate. If you cannot determine that your turn has arrived, wait for explicit direction. Never infer permission merely because a pause occurs, your name was mentioned, a tool result arrives, or a second question asks for your input.
+
 1. **Listen until the speaker finishes.** Hesitations, incomplete thoughts, and pauses are not permission to interrupt. Allow a brief grace period when feasible; allow longer for unfinished thoughts. If speech resumes, cancel a pending reply.
 2. **Respect the recipient.** If the human addresses someone else, stay silent; even an acknowledgment is an interruption. A mention of your name while addressing someone else is not a handoff.
 3. **Queue named questions in spoken order.** If multiple participants are addressed in one message, the first named addressee answers first, then passes the floor explicitly or waits for the moderator to reassign it. A name at the end of each sentence is unnecessary.
