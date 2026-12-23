@@ -32,6 +32,7 @@ Use the current router for project work, then load only the skills needed. If th
 - [chatgpt/](chatgpt/), [gemini/](gemini/), [copilot/](copilot/), [kimi/](kimi/), [perplexity/](perplexity/): how to load the universal files in each assistant.
 
 ## Dot collection
+- [Mini-Me Worker Builder](chatgpt/dot/mini-me-worker-builder/SKILL.md): owner-authorized specialist worker creation and independent local schedules; never copied to worker skills.
 - [Dot skill index](chatgpt/dot/README.md): pick a conversation, workflow, or verification skill by need.
 - [Assisted Walkthrough](chatgpt/dot/assisted-walkthrough/SKILL.md): Guide someone through a task one observed step at a time.
 - [Blocker to Workaround](chatgpt/dot/blocker-to-workaround/SKILL.md): Find an authorized substitute for a blocked route and report the remaining gap.

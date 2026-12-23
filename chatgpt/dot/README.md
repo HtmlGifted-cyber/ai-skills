@@ -14,6 +14,7 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Correction First](correction-first/SKILL.md) | Apply the latest correction to the affected work without disturbing unrelated work. |
 | [Evidence Reconciliation](evidence-reconciliation/SKILL.md) | Resolve conflicting reports by comparing scope, timing, and direct evidence. |
 | [Goal-Aligned Next Move](goal-aligned-next-move/SKILL.md) | Assess goals, evidence and constraints to choose a measurable next move. |
+| [Mini-Me Worker Builder](mini-me-worker-builder/SKILL.md) | Design and provision owner-authorized specialist workers with independent local schedules. |
 | [Mini-Me Worker](mini-me-worker/SKILL.md) | Use a separate local worker to review a draft and its evidence before handoff. |
 | [No-News Update](no-news-update/SKILL.md) | Keep people informed about ongoing work without repeating status that hasn’t changed. |
 | [Quick-Win Queue](quick-win-queue/SKILL.md) | Turn a cross-project backlog into one ready next action and a parked queue. |
@@ -26,4 +27,4 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Web Designer](web-designer/SKILL.md) | Design and verify responsive sites and dashboards with clear, useful interactions. |
 | [Yes or No First](yes-no-first/SKILL.md) | Lead with yes or no for supported binary answers and state uncertainty when needed. |
 
-Worker-safe copies of these skills (without Mini-Me Worker) are generated into [mini-me](mini-me/README.md); do not edit them by hand.
+Worker-safe copies of these skills (without Mini-Me Worker or Mini-Me Worker Builder) are generated into [mini-me](mini-me/README.md); Only skills whose exact hashes are reviewed in `tools/worker-approved-skills.json` are copied; new or changed Dot guidance is not automatically inherited. Do not edit the generated files by hand.

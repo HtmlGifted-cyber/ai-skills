@@ -7,3 +7,7 @@ Use native ChatGPT tools and already-authorized connectors or plugins for the wo
 Apply [Self Rule](dot/self-rule/SKILL.md) to approved work. Open only the matching skill in the [Dot index](dot/README.md). Plan briefly, delegate independent parts with clear ownership when useful, integrate the results, then test and deliver one working result. Don't add approvals for work already authorized; keep the applicable approvals for new consequential actions. Before public GitHub changes, remove private identities, ecosystem details, account data, and references to unrelated platforms from the content and change descriptions.
 
 ChatGPT is made by OpenAI.
+
+### Dot-only specialist worker creation
+
+The [Mini-Me Worker Builder](dot/mini-me-worker-builder/SKILL.md) is available to the parent Dot for owner-authorized specialist provisioning; existing [Mini-Me Worker](dot/mini-me-worker/SKILL.md) remains the setup/review interface. Workers receive only the exact reviewed skill versions from the worker-safe manifest, never creator skills. Local worker scheduling is independent of ChatGPT task slots and requires a running host.

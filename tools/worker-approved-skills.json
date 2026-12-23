@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "skills": {
+    "assisted-walkthrough": "a14eeb8f331b3cf8e0ab905a50bdc49f88846fb63b4e38bb1f33e5ac47899be7",
+    "blocker-to-workaround": "eb9b4cc9c9b4024faba759205dc6080219f0e1abb486f212f93d92fa14566dae",
+    "capability-preflight": "2fcc6745c0233e7a3b512c7c413b19ffe3dbadd67f39e1073dc9735c74c09918",
+    "chatgpt-model-switcher": "1c4ebbc5edc6429f256ad8d29150b0bf12fe902989955b6b3cfd791a11ee8a8d",
+    "check-before-handoff": "46cc34fafb5e8942dfb237886317fbc890e1d595f71d262b2e142497eb9e174f",
+    "checkpoint-verification": "83d190024eb4c3b621c8b4768e45527c035c5fb1362923459280bf3fe4e4e0f4",
+    "concurrent-edit-check": "b2859b90f9ca6d42ea60cafde2792a9da9cafd262c4db1ed18f401527b53ac84",
+    "conversation-field-notes": "e713a94f2ccc7686422c7a963b04456b50f260d456f33d907173ec970791f024",
+    "correction-first": "99efc19b6b110daeac5e751e0a6be76822ec10159f8687bd53542f2d0b28181a",
+    "evidence-reconciliation": "c88c6c037ccf6f81776b43e6fb44655bddc538dc23665d6a1c4d81d98e8379c2",
+    "goal-aligned-next-move": "c2a92a6cabdd6f006abae25b8d084541f067c44bf8ef8b04815a7c20780013ce",
+    "memory-boundaries": "7785d6c530f32b39f63669f9b331b27e9e1747a38e401f1ef89788ddab835f9a",
+    "no-news-update": "8b2ba0ea6184e73ba366a9d694c4bbba6b75c70d75438cd841c4905886bebeb3",
+    "quick-win-queue": "a86478a317ba21d5c9a68603e4cd2dc360903b2d53f250a2db4a1cbde19d4b4f",
+    "scheduled-run-rewrite": "d918feb104a75ccb9d85f11629b3bb3fcc27672cce3f315fd1191f28f16a7fb8",
+    "search-coverage": "bc366e6b3c435ea41b12059fd3a8e8b0982d40357d54cb20c41e74002b531b90",
+    "self-rule": "c6faf1b051f662859b9858d0d58638033abde2dcbe99bf1f00b31a515f15f5ed",
+    "session-continuity-evidence-delta": "e5f946de42641305613c651322f5465f75a0e7bbdb1704cc9adc69cd27587e11",
+    "smallest-real-world-test": "3ed7a57922b9c2a6049535e4495cc09721c7c6a3a87b440484d3c92d1ccd4bc1",
+    "uncertain-write-recovery": "d2eca2025409a2f67a0ce168f017ec782fdf934fb7556606c258bada44c8d074",
+    "voice-work-split": "f59b56c0a250c0d2b6306a10a30785b319657b5d8f048c93a5d3a0c8b98553ce",
+    "web-designer": "14abced87f001dd95ddd4a608c1b0e5832785412b70094fb6eb14ad3182d9ca2",
+    "yes-no-first": "665a40bc0217a3eba791cd0100ef31515f8764ce7d7962515e56e61e0a26e4a2"
+  }
+}

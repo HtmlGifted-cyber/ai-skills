@@ -22,3 +22,7 @@ Use the [worker repository](https://github.com/HtmlGifted-cyber/dot-mini-me-work
 4. **Handle a blocker honestly.** If setup, the verified knowledge, or the runner is unavailable, name the blocker. Apply [Check Before Handoff](../check-before-handoff/SKILL.md) directly if useful, but don't call that an independent Mini-Me verdict.
 
 Example: a candidate says a hosted app passed, but the packet contains only local unit tests. The worker should return `FIX`. Report the local result and leave the hosted result unverified unless a separate authorized hosted check passes.
+
+## Named specialists and local scheduling
+
+For owner-authorized creation of a named specialist, use the Dot-only [Mini-Me Worker Builder](../mini-me-worker-builder/SKILL.md); neither creator skill is included in the reviewed worker manifest. The base repository includes an opt-in local schedule runner with fixed review/recap actions; Patch support needs its reviewed adapter. A running host is required for independent execution and no host task slot is used. Never give the model shell, installer, schedule-editing or worker-creation capabilities. Proof and Trace are distinct workers; Patch is a separate IT specialist.

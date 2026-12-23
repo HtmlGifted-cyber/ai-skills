@@ -15,6 +15,10 @@ The current shared workflow lives in `universal/`. Load only the skill needed fo
 | `perplexity/` | Perplexity | Create a Space and paste the universal file into its instructions. |
 | `alexa/` | Alexa | Alexa has no custom-instruction slot for these skills yet; this folder holds notes for future voice versions. |
 
+## Dot specialist workers
+
+[Mini-Me Worker Builder](chatgpt/dot/mini-me-worker-builder/SKILL.md) creates owner-authorized named specialists from reviewed templates, including Patch IT Desk intake and independent local worker schedules. The creator skill is excluded from worker-safe packages.
+
 ## Skills
 
 | Skill | What it does |
