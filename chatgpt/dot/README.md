@@ -1,6 +1,6 @@
 # Dot skill index
 
-Use the [ChatGPT entry point](../README.md) for the current workflow. Load only the matching skill. For connector work, check access with Capability Preflight; use Blocker to Workaround only when the chosen route is blocked. Quick-Win Queue is for choosing what to do next, and Assisted Walkthrough is for guiding someone through their own actions. Neither controls how an authorized build is split or delivered.
+Use the [ChatGPT entry point](../README.md) for the current workflow. Load only the matching skill. In text chat, type `?skills` to browse the menu where this convention is configured. For connector work, check access with Capability Preflight; use Blocker to Workaround only when the chosen route is blocked. Quick-Win Queue is for choosing what to do next, and Assisted Walkthrough is for guiding someone through their own actions. Neither controls how an authorized build is split or delivered.
 
 | Skill | Use it to |
 | --- | --- |
@@ -12,6 +12,7 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Concurrent Edit Check](concurrent-edit-check/SKILL.md) | Preserve intervening edits when a shared item changes during drafting. |
 | [Conversation Field Notes](conversation-field-notes/SKILL.md) | Track decisions, corrections and next steps in a private note for resuming work. |
 | [Correction First](correction-first/SKILL.md) | Apply the latest correction to the affected work without disturbing unrelated work. |
+| [Dot Skill Menu](skill-menu/SKILL.md) | Browse and choose a skill in text chat with the `?skills` convention. |
 | [Evidence Reconciliation](evidence-reconciliation/SKILL.md) | Resolve conflicting reports by comparing scope, timing, and direct evidence. |
 | [Goal-Aligned Next Move](goal-aligned-next-move/SKILL.md) | Assess goals, evidence and constraints to choose a measurable next move. |
 | [Mini-Me Worker Builder](mini-me-worker-builder/SKILL.md) | Design and provision owner-authorized specialist workers with independent local schedules. |
