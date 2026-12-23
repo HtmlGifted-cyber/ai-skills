@@ -12,3 +12,12 @@ Valerie loads these skills automatically when she is installed. The online copie
 | [lan-device-inventory](lan-device-inventory.md) | Read-only list of devices on the home network and what is new. |
 | [lan-device-control](lan-device-control.md) | Cameras and Roku TVs the owner set up; asks before each change. |
 | [lan-computer-help](lan-computer-help.md) | Read-first help with a computer the owner has on the home network; no change without a yes. |
+| [offline-research-assistant](offline-research-assistant.md) | Research approved offline files and libraries with sources, freshness and uncertainty. |
+| [personal-coordinator](personal-coordinator.md) | Consolidate missed check-ins, deduplicate reports and retain unresolved items by workspace. |
+| [computer-health](computer-health.md) | Read-first local computer diagnostics; use verified approval before supported repairs. |
+| [specialist-coordinator](specialist-coordinator.md) | Route authorized specialist jobs with ownership, duplicate checks, cost limits and evidence. |
+| [remote-approval-manager](remote-approval-manager.md) | Prioritize owner notifications and request scoped approvals through supported channels. |
+| [manners](manners.md) | Use natural courtesy, apologize for any real misstep, repair and change repeated behavior. |
+| [party-call](party-call.md) | Wait for the named turn, claim completed open questions, yield and hand off respectfully. |
+
+These seven new instruction files describe desired behavior; runtime support and installer bundling depend on Valerie's current version. Check available tools and report limitations instead of pretending a safeguard or voice bridge already exists. Online refresh and offline package contents must be verified separately.
