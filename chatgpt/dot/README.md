@@ -28,3 +28,5 @@ Use the [ChatGPT entry point](../README.md) for the current workflow. Load only 
 | [Yes or No First](yes-no-first/SKILL.md) | Lead with yes or no for supported binary answers and state uncertainty when needed. |
 
 Worker-safe copies of these skills (without Mini-Me Worker or Mini-Me Worker Builder) are generated into [mini-me](mini-me/README.md); Only skills whose exact hashes are reviewed in `tools/worker-approved-skills.json` are copied; new or changed Dot guidance is not automatically inherited. Do not edit the generated files by hand.
+
+- [Project Provenance Protection](project-provenance-protection/SKILL.md): preserve accurate creator evidence, minimize disclosure and harden authorized releases without claiming platform-level locks.

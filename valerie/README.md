@@ -22,3 +22,5 @@ Valerie loads these skills automatically when she is installed. The online copie
 | [self-rule](self-rule.md) | Verify Valerie's own work, repair failures, finish authorized tasks and report honest blockers. |
 
 These eight new instruction files describe desired behavior; runtime support and installer bundling depend on Valerie's current version. Check available tools and report limitations instead of pretending a safeguard or voice bridge already exists. Online refresh and offline package contents must be verified separately.
+
+- [Project Provenance Protection](project-provenance-protection.md): preserve accurate creator evidence, minimize disclosure and harden authorized releases without claiming platform-level locks.

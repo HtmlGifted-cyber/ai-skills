@@ -11,3 +11,5 @@ ChatGPT is made by OpenAI.
 ### Dot-only specialist worker creation
 
 The [Mini-Me Worker Builder](dot/mini-me-worker-builder/SKILL.md) is available to the parent Dot for owner-authorized specialist provisioning; existing [Mini-Me Worker](dot/mini-me-worker/SKILL.md) remains the setup/review interface. Workers receive only the exact reviewed skill versions from the worker-safe manifest, never creator skills. Local worker scheduling is independent of ChatGPT task slots and requires a running host.
+
+- [Project Provenance Protection](project-provenance-protection/SKILL.md): preserve accurate creator evidence, minimize disclosure and harden authorized releases without claiming platform-level locks.

@@ -21,6 +21,8 @@ The current shared workflow lives in `universal/`. Load only the skill needed fo
 
 ## Skills
 
+[Project Provenance Protection](universal/project-provenance-protection.md) helps protect original work, record authorship evidence, minimize disclosure and evaluate reuse claims without promising an unbreakable lock. Packaged for project-capable assistants.
+
 | Skill | What it does |
 |---|---|
 | [skill-router](universal/skill-router.md) | Read first: selects relevant skills and defines the default plan, build, test, fix, deliver and authorized release workflow. |

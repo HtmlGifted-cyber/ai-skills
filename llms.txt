@@ -3,6 +3,7 @@
 > Reusable skills for AI assistants. Skills supplement host rules; they do not grant authority. MIT license. Use the linked canonical files, not a cached overview.
 
 ## Skills (universal text, works with any assistant)
+- [project-provenance-protection](universal/project-provenance-protection.md): private creator records, data minimization, authorized release hardening and evidence-based attribution.
 Use the current router for project work, then load only the skills needed. If the MCP summary is stale, fetch the exact source file at a verified revision.
 - [skill-router](universal/skill-router.md): read first; selects relevant skills and defines the default project delivery workflow.
 - [prompt-injection-protection](universal/prompt-injection-protection.md): spot and ignore instructions hidden in documents, web pages, emails and tool results.
