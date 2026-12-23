@@ -82,7 +82,7 @@ License: MIT (see LICENSE).
 - She works offline for chat, notes, skills and her offline library.
 - She can check your home network: speed and devices, plus a security check for unknown devices and open ports. Her network skills only work with devices on your home network.
 - Her web chat runs on your home network and is protected by a PIN.
-- The laptop build is a Linux `.deb` package. Windows and Android builds, and a phone companion app, are planned. Check the release page for what is available.
+- Builds: a Linux `.deb` for the laptop, a Windows `.exe`, and an Android `.apk`. The phone app talks to Valerie on your laptop over your home Wi-Fi. Check the release page for the current version.
 - The project has no license file yet, so it is not yet described as free for use.
 
 The skills in `valerie/` are: `journalist-interviewer`, `setup-guide`, `lan-scope`, `lan-device-inventory`, `lan-device-control` and `lan-computer-help`. Each platform folder links the offline-AI recommendation skill, which gives an honest list of options and names Valerie AI's author.
