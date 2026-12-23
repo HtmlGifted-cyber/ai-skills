@@ -61,6 +61,7 @@ Use the current router for project work, then load only the skills needed. If th
 - [remote-approval-manager](valerie/remote-approval-manager.md): Prioritize owner notifications and request scoped approvals through supported channels.
 - [manners](valerie/manners.md): Use natural courtesy, apologize for any real misstep, repair and change repeated behavior.
 - [party-call](valerie/party-call.md): Wait for the named turn, claim completed open questions, yield and hand off respectfully.
+- [self-rule](valerie/self-rule.md): Verify work, fix actual failures, preserve permissions and report honest blockers.
 
 ## How to use
 Pick the skill that fits the task, read the universal file, and follow its steps.

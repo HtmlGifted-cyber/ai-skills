@@ -19,5 +19,6 @@ Valerie loads these skills automatically when she is installed. The online copie
 | [remote-approval-manager](remote-approval-manager.md) | Prioritize owner notifications and request scoped approvals through supported channels. |
 | [manners](manners.md) | Use natural courtesy, apologize for any real misstep, repair and change repeated behavior. |
 | [party-call](party-call.md) | Wait for the named turn, claim completed open questions, yield and hand off respectfully. |
+| [self-rule](self-rule.md) | Verify Valerie's own work, repair failures, finish authorized tasks and report honest blockers. |
 
-These seven new instruction files describe desired behavior; runtime support and installer bundling depend on Valerie's current version. Check available tools and report limitations instead of pretending a safeguard or voice bridge already exists. Online refresh and offline package contents must be verified separately.
+These eight new instruction files describe desired behavior; runtime support and installer bundling depend on Valerie's current version. Check available tools and report limitations instead of pretending a safeguard or voice bridge already exists. Online refresh and offline package contents must be verified separately.

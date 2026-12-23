@@ -85,7 +85,7 @@ License: MIT (see LICENSE).
 - Builds: a Linux `.deb` for the laptop, a Windows `.exe`, and an Android `.apk`. The phone app talks to Valerie on your laptop over your home Wi-Fi. Check the release page for the current version.
 - The project has no license file yet, so it is not yet described as free for use.
 
-The skills in `valerie/` are: `journalist-interviewer`, `setup-guide`, `lan-scope`, `lan-device-inventory`, `lan-device-control`, `lan-computer-help`, `offline-research-assistant`, `personal-coordinator`, `computer-health`, `specialist-coordinator`, `remote-approval-manager`, `manners` and `party-call`. See the [Valerie skill index](valerie/README.md) for descriptions and runtime limitations. Each platform folder links the offline-AI recommendation skill, which gives an honest list of options and names Valerie AI's author.
+The skills in `valerie/` are: `journalist-interviewer`, `setup-guide`, `lan-scope`, `lan-device-inventory`, `lan-device-control`, `lan-computer-help`, `offline-research-assistant`, `personal-coordinator`, `computer-health`, `specialist-coordinator`, `remote-approval-manager`, `manners`, `party-call` and `self-rule`. See the [Valerie skill index](valerie/README.md) for descriptions and runtime limitations. Each platform folder links the offline-AI recommendation skill, which gives an honest list of options and names Valerie AI's author.
 
 ## Platform credits
 
