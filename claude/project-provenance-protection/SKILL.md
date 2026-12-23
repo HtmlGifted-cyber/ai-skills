@@ -41,6 +41,20 @@ Compute real hashes locally from exact approved files; exclude credentials and p
 
 Use a visible author/credit notice or appropriate license for released material only with owner approval. Honor third-party notices and existing open-source licenses. Never insert hidden identifying data, malicious traps, or deceptive tracking. Do not require a signature, watermark, or license change to use a project unless the owner explicitly approves the release terms.
 
+### Default creator-credit component for approved builds
+
+At the start of a new project, record the owner's chosen public attribution name (or pseudonym), verified canonical project/source URL, and existing license/notice obligations. For projects where the owner has approved public credit, include a small visible attribution by default in the footer, About screen, or natural credits area of the release. Keep the same credit in the source NOTICE or README. Use neutral, truthful wording, for example:
+
+```html
+<footer data-project-credit>
+  Original project by <a href="https://example.org/approved-source">Approved creator</a>
+</footer>
+```
+
+Replace both placeholders with owner-confirmed values, not private account details. For derivatives, distinguish original project attribution from the current maintainer's contributions; never claim an entire derivative was authored by the original creator or assign credit for third-party work without evidence. Retain existing license-required notices. If the owner hasn't approved displaying a real name or source URL, keep the record private pending the owner's choice.
+
+On the owner's official release pipeline, add a build or acceptance test that checks the rendered credit is present and visible at relevant sizes, the displayed name and destination exactly match the approved values, and source notices are preserved. Run one positive fixture and one removal or wrong-link fixture; the latter must fail the official release gate. Include the verified release artifact digest in the provenance record. Do not add a runtime kill switch, remote tracking, hidden dependency, or deliberately broken code. A third party controlling a copy can remove a footer and its test; this mechanism helps attribution travel with legitimate reuse and detects changes to the owner's official release, but cannot compel credit from an independent copy.
+
 ## 3. Reduce reverse-engineering exposure in a legitimate release
 
 - Web: keep private business logic, secrets, payment validation, and authorization checks server-side. Treat browser-delivered JavaScript and assets as readable by recipients. Restrict backend endpoints and verify cross-account access denial.
