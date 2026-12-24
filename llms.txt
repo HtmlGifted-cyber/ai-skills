@@ -30,6 +30,8 @@ Use the current router for project work, then load only the skills needed. If th
 
 ## Packaged versions
 - [claude/](claude/): Claude skill folders (SKILL.md) for Claude Code and the Claude apps.
+- [Duet Party Call](claude/duet/party-call/SKILL.md): named turn-taking, silence until addressed, and explicit mic handoffs.
+- [Duet Manners](claude/duet/manners/SKILL.md): natural courtesy, apology, verified repair, and respect for the speaking turn.
 - [chatgpt/](chatgpt/), [gemini/](gemini/), [copilot/](copilot/), [kimi/](kimi/), [perplexity/](perplexity/): how to load the universal files in each assistant.
 
 ## Dot collection
