@@ -6,6 +6,7 @@ Each folder holds one skill as `SKILL.md`. Copy the folder into `~/.claude/skill
 
 - [Project Provenance Protection](project-provenance-protection/SKILL.md): preserve accurate creator evidence, minimize disclosure and harden authorized releases without claiming platform-level locks.
 - [Interactive Virtual Environment Design](interactive-virtual-environment-design/SKILL.md): build explorable spatial interfaces and safely integrate tested visual changes into existing applications.
+- [Interactive 3D Character Design](interactive-3d-character-design/SKILL.md): believable avatars, modeling and animation, meaningful interactions, and regression-safe integration into existing virtual worlds.
 
 ## Duet skills
 
