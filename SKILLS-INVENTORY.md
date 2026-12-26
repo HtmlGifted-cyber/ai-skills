@@ -1,7 +1,7 @@
 # AI Skills Inventory
-**Last Updated:** December 10, 2026  
+**Last Updated:** December 26, 2026  
 **Repository:** HtmlGifted-cyber/ai-skills  
-**Total Skills:** 21 (20 existing + Last 30 Days)
+**Total Skills:** 42 (21 core + 10 Game Design + 11 Claude Duet)
 
 ---
 
@@ -71,6 +71,45 @@
 - Real-time trending analysis
 - Production-ready content generation
 - Repeatable weekly/monthly cycles
+
+---
+
+## 🎮 Game Design Skills (claude/)
+
+Added Dec 26, 2026. Ten skills for game design, balance, feel, dialogue, procedural generation and engine architecture. Each has a PROVENANCE.md.
+
+| Skill | Purpose | Added |
+|-------|---------|-------|
+| `game-design` | Judge a mechanic through a 5-part player filter (Clarity, Motivation, Response, Satisfaction, Fit) | Dec 2026 |
+| `design-system` | Write and cross-check Game Design Document modules section by section | Dec 2026 |
+| `game-design-blueprint-architect` | Turn a concept into a pre-production blueprint and scoped MVP plan | Dec 2026 |
+| `game-ideation` | Protect rough ideas, test the hook with Self-Determination Theory, generate twists | Dec 2026 |
+| `game-balance-lab` | Turn balance complaints into numbers, parameter tables and A/B tests | Dec 2026 |
+| `feel-pass` | Audit control responsiveness: input buffer, coyote time, state machines, hitstop | Dec 2026 |
+| `game-design-doctor` | Diagnose loop flaws, dead ends and dominant strategies; rank fixes | Dec 2026 |
+| `dialogue-systems` | Branching dialogue with state variables and localization keys (Ink, Yarn, JSON) | Dec 2026 |
+| `procedural-gen` | Seeded generation, room layouts, WFC constraints, weighted loot tables | Dec 2026 |
+| `game-loop-router` | Engine-ready architecture (Godot, Unity, Unreal, Phaser, Three.js) with performance guardrails | Dec 2026 |
+
+---
+
+## 🧩 Claude Duet Skills (claude/duet/)
+
+Listed here so the inventory covers the whole repo. Skill details are in each folder's SKILL.md.
+
+| Skill | Purpose |
+|-------|---------|
+| `app-release-checklist` | Check every step of an app release before anything goes live |
+| `book-promo-planner` | Plan a promo week across the owner's accounts, with approvals |
+| `department-handoff-tracker` | Keep the Department Handoffs tab current; flag stuck or unowned work |
+| `duet-mini-me-worker` | General helper-worker template that loads the Duet skills and keeps actions behind approval |
+| `ecosystem-post-check` | Confirm a post goes only to its own ecosystem's accounts |
+| `laptop-handoff` | Send a task to a Claude Code session on another computer and report back |
+| `ledger-messenger` | Read and post to the Back Office Ledger Inbox and Outbox |
+| `reader-chat-triage` | Sort form alerts and reader chats; draft replies for approval |
+| `renewal-watch` | Track domains, certificates and subscriptions before they lapse |
+| `revenue-roll-up` | Combine royalties, analytics, traffic and newsletter numbers into one report |
+| `welcome-back-brief` | Turn a voice-call transcript into an ordered brief for a Claude Code session |
 
 ---
 
