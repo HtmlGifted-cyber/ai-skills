@@ -48,6 +48,16 @@ The current shared workflow lives in `universal/`. Load only the skill needed fo
 | [offline-first-checklist](universal/offline-first-checklist.md) | Checks that the core of an app keeps working with no internet: timeouts, local-first data, home-network sharing, offline updates, honest status. |
 | [affiliate-link-manager](universal/affiliate-link-manager.md) | Keep affiliate links in one register, matched to the right brand, always disclosed, and checked monthly. |
 | [model-switcher](universal/model-switcher/SKILL.md) | Picks the cheapest available model and effort that can do the task (Quick Relay, Chill, Workload), switches only where the runtime allows it, and never falls back to paid use without approval. |
+| [web-page-design](universal/web-page-design.md) | Plan a responsive, visually appealing page with one clear action, phone-first layout, accessible contrast and honest trust signals. |
+| [interactive-page-build](universal/interactive-page-build.md) | Build small interactive parts in plain HTML, CSS and JavaScript that still work when scripts fail, with keyboard support and no external accounts. |
+| [static-deploy](universal/static-deploy.md) | Publish a finished static site with an approval step, a single publish, a live check and a rollback note. |
+| [offer-and-pricing](universal/offer-and-pricing.md) | Turn a product or service into one clear offer with a price built from real costs and no false urgency. |
+| [copy-that-converts](universal/copy-that-converts.md) | Write honest, plain-language copy with one next step, and no claims that cannot be sourced. |
+| [advertising-disclosure](universal/advertising-disclosure.md) | Label paid and affiliate promotion clearly, avoid fake endorsements and spam, and check every promotion before it runs. |
+| [cash-tracking](universal/cash-tracking.md) | Record net income and costs, compare them monthly and report facts without moving money or deciding spending. |
+| [finance-boundaries](universal/finance-boundaries.md) | Give general money information only, and hand personal investment, tax, lending or legal questions to a licensed professional. |
+| [evidence-check](universal/evidence-check.md) | Sort every claim into verified, owner-provided or unverified, and never publish an unsourced fact. |
+| [customer-replies](universal/customer-replies.md) | Draft accurate, polite customer replies from published policies only, and wait for owner approval before anything is sent. |
 
 ## Dot skills
 

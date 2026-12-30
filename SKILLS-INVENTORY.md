@@ -1,7 +1,7 @@
 # AI Skills Inventory
 **Last Updated:** December 26, 2026  
 **Repository:** HtmlGifted-cyber/ai-skills  
-**Total Skills:** 42 (21 core + 10 Game Design + 11 Claude Duet)
+**Total Skills:** 52 (31 core + 10 Game Design + 11 Claude Duet)
 
 ---
 
@@ -36,6 +36,16 @@
 | `morning-check-in` | Daily briefing builder | Compile morning summaries | Dec 2026 |
 | `offline-first-checklist` | Prep for offline work | Plan work without internet | Dec 2026 |
 | `affiliate-link-manager` | Track affiliate links | Manage commission-based URLs | Dec 2026 |
+| `web-page-design` | Web page design | Plan a responsive, visually appealing page with one clear action, phone-first layout, accessible contrast and honest trust signals. | Dec 2026 |
+| `interactive-page-build` | Interactive page build | Build small interactive parts in plain HTML, CSS and JavaScript that still work when scripts fail, with keyboard support and no external accounts. | Dec 2026 |
+| `static-deploy` | Static deploy | Publish a finished static site with an approval step, a single publish, a live check and a rollback note. | Dec 2026 |
+| `offer-and-pricing` | Offer and pricing | Turn a product or service into one clear offer with a price built from real costs and no false urgency. | Dec 2026 |
+| `copy-that-converts` | Copy that converts | Write honest, plain-language copy with one next step, and no claims that cannot be sourced. | Dec 2026 |
+| `advertising-disclosure` | Advertising disclosure | Label paid and affiliate promotion clearly, avoid fake endorsements and spam, and check every promotion before it runs. | Dec 2026 |
+| `cash-tracking` | Cash tracking | Record net income and costs, compare them monthly and report facts without moving money or deciding spending. | Dec 2026 |
+| `finance-boundaries` | Finance boundaries | Give general money information only, and hand personal investment, tax, lending or legal questions to a licensed professional. | Dec 2026 |
+| `evidence-check` | Evidence check | Sort every claim into verified, owner-provided or unverified, and never publish an unsourced fact. | Dec 2026 |
+| `customer-replies` | Customer replies | Draft accurate, polite customer replies from published policies only, and wait for owner approval before anything is sent. | Dec 2026 |
 | `run-report` | Generate work summaries | Compile daily/weekly reports | Early 2026 |
 | `project-hub-page` | Create project dashboards | Build project hub pages | Early 2026 |
 | `premortem` | Risk prediction exercise | Identify potential failures before launch | Early 2026 |
